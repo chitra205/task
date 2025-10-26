@@ -1,0 +1,26 @@
+<html>
+<head>
+<title>Events</title>
+</head>
+<body>
+
+<center>
+<h1>Upcoming Events📅</h1><br>
+<p>Dont miss any of your important events.stay updated</p>
+<hr>
+<p>Nature tourism is travel to natural areas, such as forests, deserts, or mountains, to enjoy scenery, wildlife, and outdoor activities like hiking, photography, or birdwatching. This type of tourism can support local communities and conservation efforts by creating economic incentives to protect natural habitats. However, it can have negative impacts, such as over-tourism and strain on resources, so responsible planning and management are crucial. 
+</p><br>
+<img src=C:\Users\DELL\Downloads\pexels-francesco-ungaro-1525041.jpg height="400" width="700"><br>
+<h3>Photo Gallery<br>
+Free Entry|Free Food|Pets are not Allowed<br>
+"Nature always wears the colors of the spirit" or "Nature is not a place to visit. It is home" are two-line examples of quotes about nature.</h3><br>
+<img src="C:\Users\DELL\Downloads\pexels-pixabay-33109.jpg" height="300" width="700"><br><br>
+<a href="https://www.pexels.com/search/nature%20tourism/">Click  here to see some places</a><br>
+<h4>Free Entry|Free Food|Pets are not Allowed<br>
+This is the fentastic opportunity,so everyone dont miss that.you can see the beauty of the nature </h4>
+<hr>
+<h3>Contact<br>
++7893256791|eventcollab23@gmail.com<br>9th street avenue park,Trichy,625620</h3>
+</center>
+</body>
+</html>
